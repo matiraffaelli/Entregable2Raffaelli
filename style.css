@@ -1,0 +1,53 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background-color: #2e2b2b;
+}
+
+header {
+  background: #ad9e9e;
+  background: linear-gradient(90deg, rgba(173, 158, 158, 1) 0%, rgba(0, 0, 0, 1) 100%);
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+#productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card img {
+  width: 150px;
+}
+
+button {
+  background-color: royalblue;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: dodgerblue;
+}
+
+#carrito {
+  padding: 20px;
+  background: #f3efef;
+  border-top: 3px solid #000;
+}
